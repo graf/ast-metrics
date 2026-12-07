@@ -8,6 +8,7 @@ toolchain go1.27.3
 tool google.golang.org/protobuf/cmd/protoc-gen-go
 
 require (
+	github.com/Magikdidi24/tree-sitter-ruby v0.27.1-0.20261120072316-ce33138fc109
 	github.com/bsm/openmetrics v0.4.0
 	github.com/charmbracelet/bubbles v0.18.0
 	github.com/charmbracelet/bubbletea v0.25.0
@@ -25,6 +26,7 @@ require (
 	github.com/muesli/termenv v0.16.0
 	github.com/pterm/pterm v0.12.84
 	github.com/sirupsen/logrus v1.10.2
+	github.com/smacker/go-tree-sitter v0.0.0-20240827094217-dd81d9e9be82
 	github.com/stretchr/testify v1.12.1
 	github.com/tree-sitter/go-tree-sitter v0.25.0
 	github.com/tree-sitter/tree-sitter-c-sharp v0.24.0
